@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796263653|12494501';
+const CACHE_VERSION = '1796373099|3960495';
 /** @type {string} */
 const CACHE_PREFIX = 'Dreamy Aquarium-capture-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
